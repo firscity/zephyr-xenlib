@@ -52,6 +52,15 @@ static xenlib_osal_dlist_t domain_list = XENLIB_OSAL_DLIST_STATIC_INIT(&domain_l
 XENLIB_OSAL_MUTEX_DEFINE(dl_mutex);
 XENLIB_OSAL_MUTEX_DEFINE(create_mutex);
 
+static void some_good_func(int params)
+{
+	(void) params;
+}
+
+static void some_very_very_very_very_very_very_very_very_very_bad_func(int params1, xenlib_osal_dlist_t *long_name_param) {
+	(void) params1;
+}
+
 static void arch_prepare_domain_cfg(struct xen_domain_cfg *dom_cfg,
 				    struct xen_arch_domainconfig *arch_cfg)
 {
