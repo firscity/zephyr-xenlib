@@ -1947,7 +1947,7 @@ static void xenstore_evt_thrd(void *p1, void *p2, void *p3)
 	cleanup_domain_watches(domain);
 }
 
-int start_domain_stored(struct xen_domain *domain, xen_pfn_t store_pfn)
+int start_domain_stored((struct xen_domain *domain, xen_pfn_t store_pfn)
 {
 	int rc = 0, err_ret;
 	struct xenstore *xenstore;
